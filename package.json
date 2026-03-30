@@ -1,0 +1,20 @@
+{
+  "name": "agentic-patterns-demo",
+  "version": "1.0.0",
+  "description": "Agentic Design Patterns Demo - Node.js implementations",
+  "type": "module",
+  "scripts": {
+    "demo:chaining": "node 01-prompt-chaining/demo.js",
+    "demo:routing": "node 02-routing/demo.js",
+    "demo:parallelization": "node 03-parallelization/demo.js",
+    "demo:reflection": "node 04-reflection/demo.js",
+    "demo:tool-use": "node 05-tool-use/demo.js",
+    "demo:planning": "node 06-planning/demo.js",
+    "demo:multi-agent": "node 07-multi-agent/demo.js",
+    "demo:memory": "node 08-memory-management/demo.js",
+    "demo:exception": "node 09-exception-handling/demo.js",
+    "demo:hitl": "node 10-human-in-the-loop/demo.js"
+  },
+  "keywords": ["agentic", "ai", "design-patterns", "llm"],
+  "license": "MIT"
+}
